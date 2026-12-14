@@ -1,0 +1,28 @@
+# Dépendances et sorties compilées locales
+node_modules/
+EDExplorerTray.exe
+*.exe
+*.dll
+build/
+dist/
+
+# Identifiants et configuration privée
+.env
+.env.*
+credentials.xml
+credentials.dat
+credentials.json
+*.secret
+
+# Journaux et données d’exécution
+logs/
+*.log
+*.pid
+*.tmp
+source.zip
+
+# Fichiers éditeur
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,16 @@
+{
+  "name": "ed-explorer-cloud-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pont WebDAV local non officiel pour le Cloud ÉcoleDirecte sous Windows",
+  "type": "module",
+  "main": "ed-webdav.js",
+  "scripts": {
+    "start": "node ed-webdav.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.5",
+    "axios-cookiejar-support": "^6.0.5",
+    "tough-cookie": "^6.0.0"
+  }
+}
